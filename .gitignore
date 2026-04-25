@@ -1,0 +1,9 @@
+# Never commit secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Database (optional – you may want to track it)
+negotiations.db
